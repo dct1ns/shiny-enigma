@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(grep:*)",
+      "Bash(cd:*)",
+      "Bash(cp:*)",
+      "Bash(cd:*)",
+      "Bash(cd:*)",
+      "Bash(for file in *.php)",
+      "Bash(do echo \"Processing $file\")",
+      "Bash(sed:*)",
+      "Bash(true)",
+      "Bash(done)",
+      "Bash(cd:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": []
+  }
+}

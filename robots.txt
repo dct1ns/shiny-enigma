@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://peak-performance-crossfit.com/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
+# Disallow certain directories if needed
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow important pages
+Allow: /index.php
+Allow: /about.php
+Allow: /services.php
+Allow: /programs.php
+Allow: /trainers.php
+Allow: /blog.php
+Allow: /contact.php
+Allow: /assets/

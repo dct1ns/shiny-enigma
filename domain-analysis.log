@@ -1,0 +1,57 @@
+DOMAIN ANALYSIS LOG
+===================
+
+KEYWORD EXTRACTION:
+------------------
+Primary Keywords: crossfit (337 occurrences), fitness (149 occurrences), trainer (230 occurrences)
+Secondary Keywords: training (56 occurrences), workout (14 occurrences), cardio (3 occurrences)
+Template Files: fitness-focused template with crossfit specialization
+Image Analysis: Multiple trainer photos, workout images, gym equipment, crossfit-related graphics
+Site Niche: CrossFit gym/fitness center with training programs and certified trainers
+
+SITE NICHE IDENTIFICATION:
+-------------------------
+Primary Focus: CrossFit training facility
+Secondary Services: General fitness programs, personal training
+Target Market: Fitness enthusiasts, crossfit athletes, people seeking intensive training
+Business Model: Local gym/training center with membership programs
+
+DOMAIN OPTIONS:
+--------------
+1. elite-crossfit-center
+2. crossfit-strength-hub
+3. iron-forge-fitness
+4. peak-performance-crossfit
+5. titan-crossfit-gym
+
+SELECTED DOMAIN: peak-performance-crossfit
+Reasoning: Professional, aspirational, clearly indicates crossfit focus, memorable and brandable
+
+PAGE RELEVANCE SCORING:
+======================
+
+Analyzing template pages for content relevance...
+
+| Page Name               | Score | Action | Reasoning |
+|------------------------|-------|---------|-----------|
+| index.html             | 5.0   | KEEP    | Primary crossfit homepage, high keyword density |
+| about.html             | 4.2   | KEEP    | Essential about page, gym history/mission |
+| services.html          | 4.8   | KEEP    | Core service offerings, programs |
+| trainer.html           | 4.9   | KEEP    | Staff profiles, trainer credentials |
+| program.html           | 4.7   | KEEP    | Training programs, schedules |
+| contacts.html          | 3.5   | KEEP    | Essential contact information |
+| blog.html              | 3.2   | KEEP    | News/updates, fitness tips |
+| single-blog.html       | 2.1   | MERGE   | Merge into blog.html |
+| home-fitness.html      | 3.8   | MERGE   | Alternative layout, merge into main |
+| home-crossfit-lite.html| 3.6   | MERGE   | Alternative layout, merge into main |
+| index.html?storefront  | 0.5   | REMOVE  | Demo file, not needed |
+
+FINAL PAGE STRUCTURE:
+- Home (index.php)
+- About (about.php) 
+- Services (services.php)
+- Programs (programs.php)
+- Trainers (trainers.php)
+- News (blog.php)
+- Contact (contact.php)
+- Legal pages (terms.php, privacy.php, cookies.php)
